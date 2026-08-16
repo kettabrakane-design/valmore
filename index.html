@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VALMORÉ — خياطة رجالية كلاسيكية معاصرة.">
+  <title>VALMORÉ | أناقة رجالية خالدة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">شحن مجاني للطلبات ابتداءً من 20,000 د.ج <span>✦</span> إتقانٌ يُرى في التفاصيل</div>
+  <header class="header"><button class="menu-btn" aria-label="القائمة">☰</button><a class="logo" href="#home">VALMORÉ<small>MAISON DE GENTILHOMME</small></a><nav><a href="#collection">المجموعة</a><a href="#story">دار فالموري</a><a href="#contact">تواصل معنا</a></nav><div class="actions"><button id="searchToggle" aria-label="بحث">⌕</button><button id="cartToggle" aria-label="سلة">سلة <b id="cartCount">0</b></button></div></header>
+  <div id="searchPanel" class="search-panel"><input id="searchInput" placeholder="ابحث عن بدلة، قميص، بليزر..." autocomplete="off"><button id="searchClose">إغلاق</button></div>
+
+  <main id="home">
+    <section class="hero"><div class="hero-copy"><p class="eyebrow">مجموعة خريف وشتاء 2026</p><h1>أناقة لا<br>تتبع الزمن.</h1><p>قطع رجالية كلاسيكية صُممت للرجل الذي يعرف أن الحضور يبدأ من التفاصيل.</p><a class="button gold" href="#collection">اكتشف المجموعة</a></div></section>
+    <section class="intro"><p class="eyebrow">الصنعة الراقية</p><h2>بذوق هادئ، أثرٌ لا يُنسى.</h2><p>نختار الأقمشة ونضبط القصّات لنصنع خزانةً تدوم، من الصباح العملي إلى أكثر الأمسيات تميّزًا.</p></section>
+    <section class="categories"><a href="#collection" data-category="البدلات"><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=85" alt="بدلات"><span>البدلات <i>←</i></span></a><a href="#collection" data-category="القمصان"><img src="https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?auto=format&fit=crop&w=900&q=85" alt="قمصان"><span>القمصان <i>←</i></span></a><a href="#collection" data-category="البليزرات"><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=85" alt="بليزرات"><span>البليزرات <i>←</i></span></a></section>
+    <section id="collection" class="shop"><div class="section-head"><div><p class="eyebrow">اختيارات الدار</p><h2>المجموعة</h2></div><button id="filtersToggle" class="filter-button">تصفية وترتيب ☷</button></div><div id="filters" class="filters"><button class="active" data-filter="الكل">الكل</button><button data-filter="البدلات">البدلات</button><button data-filter="القمصان">القمصان</button><button data-filter="السراويل">السراويل</button><button data-filter="البليزرات">البليزرات</button><button data-filter="الإكسسوارات">الإكسسوارات</button></div><p id="resultText" class="result-text"></p><div id="productGrid" class="product-grid"></div></section>
+    <section id="story" class="editorial"><div><p class="eyebrow">حكاية VALMORÉ</p><h2>القيمة الحقيقية<br>لا تحتاج إلى ضجيج.</h2><p>منذ الفكرة الأولى، جمعنا بين دقة الخياطة التقليدية ورؤية معاصرة للرجل الأنيق. كل قطعة تحمل وعدًا بسيطًا: أن تشعرك بأنها خُلقت لك.</p><a href="#contact" class="text-link">تعرف إلى دارنا ←</a></div><img src="https://images.unsplash.com/photo-1610652492500-ded49ceeb378?auto=format&fit=crop&w=1200&q=85" alt="تفاصيل خياطة راقية"></section>
+    <section class="service"><div><span>01</span><h3>تغليف هدايا</h3><p>تجربة وصول تليق بالقطعة.</p></div><div><span>02</span><h3>مقاسات مدروسة</h3><p>دليل واضح لمظهر واثق.</p></div><div><span>03</span><h3>توصيل موثوق</h3><p>إلى جميع الولايات.</p></div></section>
+  </main>
+  <footer id="contact"><div><a class="logo" href="#home">VALMORÉ<small>MAISON DE GENTILHOMME</small></a><p>أناقة رجالية، بتوقيع جزائري.</p></div><div><h4>القائمة</h4><a href="#collection">تسوّق المجموعة</a><a href="#story">عن الدار</a><a href="mailto:bonjour@valmore.dz">bonjour@valmore.dz</a></div><div><h4>رسائل الدار</h4><p>اشترك لتصلك الإصدارات الجديدة.</p><form id="newsletter"><input type="email" required placeholder="بريدك الإلكتروني"><button>اشتراك</button></form></div><small>© 2026 VALMORÉ. جميع الحقوق محفوظة.</small></footer>
+  <aside id="cartDrawer" class="drawer"><div class="drawer-head"><h2>سلة المشتريات</h2><button class="close-cart">×</button></div><div id="cartItems"></div><div class="cart-bottom"><div><span>الإجمالي</span><strong id="cartTotal">0 د.ج</strong></div><button id="checkoutBtn" class="button gold full">إتمام الطلب</button></div></aside><div id="overlay"></div>
+  <dialog id="productModal"><button class="modal-close">×</button><div id="productDetail"></div></dialog>
+  <dialog id="checkoutModal"><button class="modal-close">×</button><div class="checkout"><p class="eyebrow">إتمام الطلب</p><h2>تفاصيل التوصيل</h2><form id="checkoutForm"><input required placeholder="الاسم الكامل"><input required type="tel" placeholder="رقم الهاتف"><input required placeholder="الولاية"><input required placeholder="العنوان الكامل"><select required><option value="">طريقة الدفع</option><option>الدفع عند الاستلام</option></select><button class="button gold full">تأكيد الطلب</button></form></div></dialog>
+  <div id="toast"></div><script src="app.js"></script>
+</body></html>
